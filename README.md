@@ -2,7 +2,7 @@
 
 Official brand assets and media resources for **Urusa Hideout** and **Urusa Hub**.
 
-![Assets](https://img.shields.io/badge/Assets-9-9B59B6)
+![Assets](https://img.shields.io/badge/Assets-10-9B59B6)
 ![Hosting](https://img.shields.io/badge/Hosting-GitHub%20Pages-238636)
 ![README](https://img.shields.io/badge/README-Automated-0969DA)
 ![Contributions](https://img.shields.io/badge/Contributions-Welcome-9B59B6)
@@ -27,7 +27,7 @@ This repository provides publicly accessible resources for:
 
 | Property       | Value                   |
 | -------------- | ----------------------- |
-| Total Assets   | 9        |
+| Total Assets   | 10        |
 | Hosting        | GitHub Pages            |
 | Documentation  | Automatically generated |
 | Default Branch | main                    |
@@ -252,26 +252,26 @@ Read the [Contribution Guidelines](CONTRIBUTING.md) before making changes.
 >
 >
 > <details>
-> <summary>📁 <b>4-minimal-icon </b> (1 asset)</summary>
+> <summary>📁 <b>4-minimal-icon</b> (1 asset)</summary>
 >
 > > <details>
 > > <summary>🖼️ Urusa_Minimal_Icon_Purple.png</summary>
 > >
-> > > <img src="1-branding/4-minimal-icon%20/Urusa_Minimal_Icon_Purple.png" width="240">
+> > > <img src="1-branding/4-minimal-icon/Urusa_Minimal_Icon_Purple.png" width="240">
 > > >
 > > > **GitHub Pages URL**
 > > >
 > > > ```text
-> > > https://manhnha210505.github.io/urusa-assets/1-branding/4-minimal-icon%20/Urusa_Minimal_Icon_Purple.png
+> > > https://manhnha210505.github.io/urusa-assets/1-branding/4-minimal-icon/Urusa_Minimal_Icon_Purple.png
 > > > ```
 > > >
 > > > **Raw URL**
 > > >
 > > > ```text
-> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/4-minimal-icon%20/Urusa_Minimal_Icon_Purple.png
+> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/4-minimal-icon/Urusa_Minimal_Icon_Purple.png
 > > > ```
 > > >
-> > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/4-minimal-icon%20/Urusa_Minimal_Icon_Purple.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/4-minimal-icon%20/Urusa_Minimal_Icon_Purple.png)
+> > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/4-minimal-icon/Urusa_Minimal_Icon_Purple.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/4-minimal-icon/Urusa_Minimal_Icon_Purple.png)
 > >
 > > </details>
 >
@@ -341,6 +341,32 @@ Read the [Contribution Guidelines](CONTRIBUTING.md) before making changes.
 > > > [Open Image](https://manhnha210505.github.io/urusa-assets/4-banners/discord/Discord-Suppor-Banner.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/4-banners/discord/Discord-Suppor-Banner.png)
 > >
 > > </details>
+>
+> </details>
+
+</details>
+
+<details>
+<summary>📁 <b>5-testing</b> (1 asset)</summary>
+
+> <details>
+> <summary>🖼️ test-valid-asset.png</summary>
+>
+> > <img src="5-testing/test-valid-asset.png" width="240">
+> >
+> > **GitHub Pages URL**
+> >
+> > ```text
+> > https://manhnha210505.github.io/urusa-assets/5-testing/test-valid-asset.png
+> > ```
+> >
+> > **Raw URL**
+> >
+> > ```text
+> > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/5-testing/test-valid-asset.png
+> > ```
+> >
+> > [Open Image](https://manhnha210505.github.io/urusa-assets/5-testing/test-valid-asset.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/5-testing/test-valid-asset.png)
 >
 > </details>
 
