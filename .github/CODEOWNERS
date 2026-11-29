@@ -1,0 +1,32 @@
+
+# ==================================================
+# URUSA ASSETS - CODE OWNERS
+# ==================================================
+
+# Default repository owner
+* @manhnha210505
+
+# Brand identity
+/1-branding/ @manhnha210505
+
+# Icons
+/2-icons/ @manhnha210505
+
+# Discord embeds
+/3-embeds/ @manhnha210505
+
+# Banners
+/4-banners/ @manhnha210505
+
+# Documentation
+/README.md @manhnha210505
+/README.template.md @manhnha210505
+/CONTRIBUTING.md @manhnha210505
+
+# Automation and scripts
+/scripts/ @manhnha210505
+/.github/ @manhnha210505
+
+# Repository configuration
+/.gitignore @manhnha210505
+/.nojekyll @manhnha210505
