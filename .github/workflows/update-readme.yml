@@ -1,4 +1,4 @@
-name: Update Asset README
+name: README Consistency Audit
 
 on:
   push:
@@ -8,40 +8,43 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: update-assets-readme
-  cancel-in-progress: false
+  group: readme-audit-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  update-readme:
+  audit-readme:
+    name: Audit Published README
     runs-on: ubuntu-latest
+    timeout-minutes: 5
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
-          ref: main
+          persist-credentials: false
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
       - name: Generate README
-        run: python scripts/generate_readme.py
-
-      - name: Commit and push changes
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python scripts/generate_readme.py
 
-          git add README.md
-
-          if git diff --cached --quiet; then
-            echo "No changes detected."
-          else
-            git commit -m "docs: auto-update asset README"
-            git push origin main
+      - name: Verify published README
+        run: |
+          if ! git diff --exit-code -- README.md; then
+            echo "::error::Published README is outdated."
+            echo "Regenerate README and submit a pull request."
+            exit 1
           fi
+
+      - name: Audit summary
+        if: always()
+        run: |
+          echo "## README Consistency Audit" >> "$GITHUB_STEP_SUMMARY"
+          echo "Status: ${{ job.status }}" >> "$GITHUB_STEP_SUMMARY"
