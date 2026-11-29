@@ -22,38 +22,7 @@ Official brand assets and media resources for Urusa Hideout and Urusa Hub.
 ## Asset Library
 
 <details>
-<summary><b>banners</b> (1 asset)</summary>
-
-> <details>
-> <summary><b>discord</b> (1 asset)</summary>
->
-> > <details>
-> > <summary>Discord-Suppor-Banner.png</summary>
-> >
-> > > <img src="banners/discord/Discord-Suppor-Banner.png" width="240">
-> > >
-> > > **GitHub Pages URL**
-> > >
-> > > ```text
-> > > https://manhnha210505.github.io/urusa-assets/banners/discord/Discord-Suppor-Banner.png
-> > > ```
-> > >
-> > > **Raw URL**
-> > >
-> > > ```text
-> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/banners/discord/Discord-Suppor-Banner.png
-> > > ```
-> > >
-> > > [Open Image](https://manhnha210505.github.io/urusa-assets/banners/discord/Discord-Suppor-Banner.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/banners/discord/Discord-Suppor-Banner.png)
-> >
-> > </details>
->
-> </details>
-
-</details>
-
-<details>
-<summary><b>branding</b> (8 assets)</summary>
+<summary><b>1-branding</b> (8 assets)</summary>
 
 > <details>
 > <summary><b>1-primary-logo</b> (2 assets)</summary>
@@ -61,21 +30,21 @@ Official brand assets and media resources for Urusa Hideout and Urusa Hub.
 > > <details>
 > > <summary>Urusa-Primary-Logo-NoBG.png</summary>
 > >
-> > > <img src="branding/1-primary-logo/Urusa-Primary-Logo-NoBG.png" width="240">
+> > > <img src="1-branding/1-primary-logo/Urusa-Primary-Logo-NoBG.png" width="240">
 > > >
 > > > **GitHub Pages URL**
 > > >
 > > > ```text
-> > > https://manhnha210505.github.io/urusa-assets/branding/1-primary-logo/Urusa-Primary-Logo-NoBG.png
+> > > https://manhnha210505.github.io/urusa-assets/1-branding/1-primary-logo/Urusa-Primary-Logo-NoBG.png
 > > > ```
 > > >
 > > > **Raw URL**
 > > >
 > > > ```text
-> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/branding/1-primary-logo/Urusa-Primary-Logo-NoBG.png
+> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/1-primary-logo/Urusa-Primary-Logo-NoBG.png
 > > > ```
 > > >
-> > > [Open Image](https://manhnha210505.github.io/urusa-assets/branding/1-primary-logo/Urusa-Primary-Logo-NoBG.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/branding/1-primary-logo/Urusa-Primary-Logo-NoBG.png)
+> > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/1-primary-logo/Urusa-Primary-Logo-NoBG.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/1-primary-logo/Urusa-Primary-Logo-NoBG.png)
 > >
 > > </details>
 > >
@@ -83,21 +52,21 @@ Official brand assets and media resources for Urusa Hideout and Urusa Hub.
 > > <details>
 > > <summary>Urusa-Primary-Logo-WhiteBG.png</summary>
 > >
-> > > <img src="branding/1-primary-logo/Urusa-Primary-Logo-WhiteBG.png" width="240">
+> > > <img src="1-branding/1-primary-logo/Urusa-Primary-Logo-WhiteBG.png" width="240">
 > > >
 > > > **GitHub Pages URL**
 > > >
 > > > ```text
-> > > https://manhnha210505.github.io/urusa-assets/branding/1-primary-logo/Urusa-Primary-Logo-WhiteBG.png
+> > > https://manhnha210505.github.io/urusa-assets/1-branding/1-primary-logo/Urusa-Primary-Logo-WhiteBG.png
 > > > ```
 > > >
 > > > **Raw URL**
 > > >
 > > > ```text
-> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/branding/1-primary-logo/Urusa-Primary-Logo-WhiteBG.png
+> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/1-primary-logo/Urusa-Primary-Logo-WhiteBG.png
 > > > ```
 > > >
-> > > [Open Image](https://manhnha210505.github.io/urusa-assets/branding/1-primary-logo/Urusa-Primary-Logo-WhiteBG.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/branding/1-primary-logo/Urusa-Primary-Logo-WhiteBG.png)
+> > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/1-primary-logo/Urusa-Primary-Logo-WhiteBG.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/1-primary-logo/Urusa-Primary-Logo-WhiteBG.png)
 > >
 > > </details>
 >
@@ -110,21 +79,21 @@ Official brand assets and media resources for Urusa Hideout and Urusa Hub.
 > > <details>
 > > <summary>Glowing Bear and Crescent Emblem.png</summary>
 > >
-> > > <img src="branding/2-dark-mode-logo/Glowing%20Bear%20and%20Crescent%20Emblem.png" width="240">
+> > > <img src="1-branding/2-dark-mode-logo/Glowing%20Bear%20and%20Crescent%20Emblem.png" width="240">
 > > >
 > > > **GitHub Pages URL**
 > > >
 > > > ```text
-> > > https://manhnha210505.github.io/urusa-assets/branding/2-dark-mode-logo/Glowing%20Bear%20and%20Crescent%20Emblem.png
+> > > https://manhnha210505.github.io/urusa-assets/1-branding/2-dark-mode-logo/Glowing%20Bear%20and%20Crescent%20Emblem.png
 > > > ```
 > > >
 > > > **Raw URL**
 > > >
 > > > ```text
-> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/branding/2-dark-mode-logo/Glowing%20Bear%20and%20Crescent%20Emblem.png
+> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/2-dark-mode-logo/Glowing%20Bear%20and%20Crescent%20Emblem.png
 > > > ```
 > > >
-> > > [Open Image](https://manhnha210505.github.io/urusa-assets/branding/2-dark-mode-logo/Glowing%20Bear%20and%20Crescent%20Emblem.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/branding/2-dark-mode-logo/Glowing%20Bear%20and%20Crescent%20Emblem.png)
+> > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/2-dark-mode-logo/Glowing%20Bear%20and%20Crescent%20Emblem.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/2-dark-mode-logo/Glowing%20Bear%20and%20Crescent%20Emblem.png)
 > >
 > > </details>
 > >
@@ -132,21 +101,21 @@ Official brand assets and media resources for Urusa Hideout and Urusa Hub.
 > > <details>
 > > <summary>Urusa_Dark_Mode_Logo_DarkBG .png</summary>
 > >
-> > > <img src="branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_DarkBG%20.png" width="240">
+> > > <img src="1-branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_DarkBG%20.png" width="240">
 > > >
 > > > **GitHub Pages URL**
 > > >
 > > > ```text
-> > > https://manhnha210505.github.io/urusa-assets/branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_DarkBG%20.png
+> > > https://manhnha210505.github.io/urusa-assets/1-branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_DarkBG%20.png
 > > > ```
 > > >
 > > > **Raw URL**
 > > >
 > > > ```text
-> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_DarkBG%20.png
+> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_DarkBG%20.png
 > > > ```
 > > >
-> > > [Open Image](https://manhnha210505.github.io/urusa-assets/branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_DarkBG%20.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_DarkBG%20.png)
+> > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_DarkBG%20.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_DarkBG%20.png)
 > >
 > > </details>
 > >
@@ -154,21 +123,21 @@ Official brand assets and media resources for Urusa Hideout and Urusa Hub.
 > > <details>
 > > <summary>Urusa_Dark_Mode_Logo_NoBG .png</summary>
 > >
-> > > <img src="branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_NoBG%20.png" width="240">
+> > > <img src="1-branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_NoBG%20.png" width="240">
 > > >
 > > > **GitHub Pages URL**
 > > >
 > > > ```text
-> > > https://manhnha210505.github.io/urusa-assets/branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_NoBG%20.png
+> > > https://manhnha210505.github.io/urusa-assets/1-branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_NoBG%20.png
 > > > ```
 > > >
 > > > **Raw URL**
 > > >
 > > > ```text
-> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_NoBG%20.png
+> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_NoBG%20.png
 > > > ```
 > > >
-> > > [Open Image](https://manhnha210505.github.io/urusa-assets/branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_NoBG%20.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_NoBG%20.png)
+> > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_NoBG%20.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/2-dark-mode-logo/Urusa_Dark_Mode_Logo_NoBG%20.png)
 > >
 > > </details>
 >
@@ -181,21 +150,21 @@ Official brand assets and media resources for Urusa Hideout and Urusa Hub.
 > > <details>
 > > <summary>White Bear Crescent Emblem.png</summary>
 > >
-> > > <img src="branding/3-monochrome-logo/White%20Bear%20Crescent%20Emblem.png" width="240">
+> > > <img src="1-branding/3-monochrome-logo/White%20Bear%20Crescent%20Emblem.png" width="240">
 > > >
 > > > **GitHub Pages URL**
 > > >
 > > > ```text
-> > > https://manhnha210505.github.io/urusa-assets/branding/3-monochrome-logo/White%20Bear%20Crescent%20Emblem.png
+> > > https://manhnha210505.github.io/urusa-assets/1-branding/3-monochrome-logo/White%20Bear%20Crescent%20Emblem.png
 > > > ```
 > > >
 > > > **Raw URL**
 > > >
 > > > ```text
-> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/branding/3-monochrome-logo/White%20Bear%20Crescent%20Emblem.png
+> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/3-monochrome-logo/White%20Bear%20Crescent%20Emblem.png
 > > > ```
 > > >
-> > > [Open Image](https://manhnha210505.github.io/urusa-assets/branding/3-monochrome-logo/White%20Bear%20Crescent%20Emblem.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/branding/3-monochrome-logo/White%20Bear%20Crescent%20Emblem.png)
+> > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/3-monochrome-logo/White%20Bear%20Crescent%20Emblem.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/3-monochrome-logo/White%20Bear%20Crescent%20Emblem.png)
 > >
 > > </details>
 >
@@ -208,21 +177,21 @@ Official brand assets and media resources for Urusa Hideout and Urusa Hub.
 > > <details>
 > > <summary>Urusa_Minimal_Icon_Purple.png</summary>
 > >
-> > > <img src="branding/4-minimal-icon%20/Urusa_Minimal_Icon_Purple.png" width="240">
+> > > <img src="1-branding/4-minimal-icon%20/Urusa_Minimal_Icon_Purple.png" width="240">
 > > >
 > > > **GitHub Pages URL**
 > > >
 > > > ```text
-> > > https://manhnha210505.github.io/urusa-assets/branding/4-minimal-icon%20/Urusa_Minimal_Icon_Purple.png
+> > > https://manhnha210505.github.io/urusa-assets/1-branding/4-minimal-icon%20/Urusa_Minimal_Icon_Purple.png
 > > > ```
 > > >
 > > > **Raw URL**
 > > >
 > > > ```text
-> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/branding/4-minimal-icon%20/Urusa_Minimal_Icon_Purple.png
+> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/4-minimal-icon%20/Urusa_Minimal_Icon_Purple.png
 > > > ```
 > > >
-> > > [Open Image](https://manhnha210505.github.io/urusa-assets/branding/4-minimal-icon%20/Urusa_Minimal_Icon_Purple.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/branding/4-minimal-icon%20/Urusa_Minimal_Icon_Purple.png)
+> > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/4-minimal-icon%20/Urusa_Minimal_Icon_Purple.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/4-minimal-icon%20/Urusa_Minimal_Icon_Purple.png)
 > >
 > > </details>
 >
@@ -232,37 +201,68 @@ Official brand assets and media resources for Urusa Hideout and Urusa Hub.
 > <details>
 > <summary>Urusa Script Hub Brand System.png</summary>
 >
-> > <img src="branding/Urusa%20Script%20Hub%20Brand%20System.png" width="240">
+> > <img src="1-branding/Urusa%20Script%20Hub%20Brand%20System.png" width="240">
 > >
 > > **GitHub Pages URL**
 > >
 > > ```text
-> > https://manhnha210505.github.io/urusa-assets/branding/Urusa%20Script%20Hub%20Brand%20System.png
+> > https://manhnha210505.github.io/urusa-assets/1-branding/Urusa%20Script%20Hub%20Brand%20System.png
 > > ```
 > >
 > > **Raw URL**
 > >
 > > ```text
-> > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/branding/Urusa%20Script%20Hub%20Brand%20System.png
+> > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/Urusa%20Script%20Hub%20Brand%20System.png
 > > ```
 > >
-> > [Open Image](https://manhnha210505.github.io/urusa-assets/branding/Urusa%20Script%20Hub%20Brand%20System.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/branding/Urusa%20Script%20Hub%20Brand%20System.png)
+> > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/Urusa%20Script%20Hub%20Brand%20System.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/Urusa%20Script%20Hub%20Brand%20System.png)
 >
 > </details>
 
 </details>
 
 <details>
-<summary><b>embeds</b> (0 assets)</summary>
+<summary><b>2-icons</b> (0 assets)</summary>
 
 > *No assets available yet.*
 
 </details>
 
 <details>
-<summary><b>icons</b> (0 assets)</summary>
+<summary><b>3-embeds</b> (0 assets)</summary>
 
 > *No assets available yet.*
+
+</details>
+
+<details>
+<summary><b>4-banners</b> (1 asset)</summary>
+
+> <details>
+> <summary><b>discord</b> (1 asset)</summary>
+>
+> > <details>
+> > <summary>Discord-Suppor-Banner.png</summary>
+> >
+> > > <img src="4-banners/discord/Discord-Suppor-Banner.png" width="240">
+> > >
+> > > **GitHub Pages URL**
+> > >
+> > > ```text
+> > > https://manhnha210505.github.io/urusa-assets/4-banners/discord/Discord-Suppor-Banner.png
+> > > ```
+> > >
+> > > **Raw URL**
+> > >
+> > > ```text
+> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/4-banners/discord/Discord-Suppor-Banner.png
+> > > ```
+> > >
+> > > [Open Image](https://manhnha210505.github.io/urusa-assets/4-banners/discord/Discord-Suppor-Banner.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/4-banners/discord/Discord-Suppor-Banner.png)
+> >
+> > </details>
+>
+> </details>
 
 </details>
 
