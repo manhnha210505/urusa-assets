@@ -1,17 +1,9 @@
-
 name: Update Asset README
 
 on:
   push:
     branches:
       - main
-    paths:
-      - "branding/**"
-      - "banners/**"
-      - "embeds/**"
-      - "icons/**"
-      - "scripts/generate_readme.py"
-      - ".github/workflows/update-readme.yml"
 
   workflow_dispatch:
 

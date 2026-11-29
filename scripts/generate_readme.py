@@ -1,6 +1,11 @@
 
 from pathlib import Path
 from urllib.parse import quote
+from html import escape
+
+# ==========================================
+# Configuration
+# ==========================================
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -9,88 +14,222 @@ REPOSITORY = "urusa-assets"
 BRANCH = "main"
 
 PAGES_URL = f"https://{USERNAME}.github.io/{REPOSITORY}"
+
 RAW_URL = (
     f"https://raw.githubusercontent.com/"
     f"{USERNAME}/{REPOSITORY}/{BRANCH}"
 )
 
-CATEGORIES = {
-    "branding": "Branding",
-    "banners": "Banners",
-    "embeds": "Embeds",
-    "icons": "Icons",
-}
-
 EXTENSIONS = {
-    ".png", ".jpg", ".jpeg", ".webp",
-    ".gif", ".svg", ".ico", ".avif"
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".webp",
+    ".gif",
+    ".svg",
+    ".ico",
+    ".avif",
 }
 
-sections = []
-total_assets = 0
+EXCLUDED_DIRECTORIES = {
+    ".git",
+    ".github",
+    "scripts",
+    "node_modules",
+    "__pycache__",
+    "venv",
+    ".venv",
+}
 
-for directory, title in CATEGORIES.items():
-    folder = ROOT / directory
+# ==========================================
+# Asset Detection
+# ==========================================
 
-    if not folder.exists():
-        continue
-
-    images = sorted(
-        file for file in folder.rglob("*")
-        if file.is_file()
-        and file.suffix.lower() in EXTENSIONS
-        and not file.name.startswith(".")
+def is_image(path):
+    return (
+        path.is_file()
+        and not path.is_symlink()
+        and not path.name.startswith(".")
+        and path.suffix.lower() in EXTENSIONS
     )
 
-    total_assets += len(images)
 
-    sections.append(f"## {title}\n")
-
-    if not images:
-        sections.append("*No assets available yet.*\n")
-        continue
-
-    sections.append(
-        "| Preview | File name | Pages URL | Raw URL |"
-    )
-    sections.append(
-        "| :---: | --- | --- | --- |"
+def is_valid_folder(path):
+    return (
+        path.is_dir()
+        and not path.is_symlink()
+        and not path.name.startswith(".")
+        and path.name not in EXCLUDED_DIRECTORIES
     )
 
-    for image in images:
-        path = image.relative_to(ROOT).as_posix()
-        encoded = quote(path, safe="/")
-        pages = f"{PAGES_URL}/{encoded}"
-        raw = f"{RAW_URL}/{encoded}"
-        name = image.name.replace("|", "&#124;")
 
-        sections.append(
-            f'| <img src="{encoded}" width="100"> '
-            f'| {name} '
-            f'| [Open]({pages}) '
-            f'| [Raw]({raw}) |'
+def get_images(folder):
+    return sorted(
+        [
+            item for item in folder.iterdir()
+            if is_image(item)
+        ],
+        key=lambda item: item.name.lower()
+    )
+
+
+def get_folders(folder):
+    return sorted(
+        [
+            item for item in folder.iterdir()
+            if is_valid_folder(item)
+        ],
+        key=lambda item: item.name.lower()
+    )
+
+
+def count_assets(folder):
+    total = len(get_images(folder))
+
+    for child in get_folders(folder):
+        total += count_assets(child)
+
+    return total
+
+
+# ==========================================
+# Asset Renderer
+# ==========================================
+
+def render_asset(image):
+    relative_path = image.relative_to(ROOT).as_posix()
+
+    encoded_path = quote(relative_path, safe="/")
+
+    pages = f"{PAGES_URL}/{encoded_path}"
+    raw = f"{RAW_URL}/{encoded_path}"
+
+    return "\n".join([
+        "<details>",
+        f"<summary>{escape(image.name)}</summary>",
+        "",
+        f'<img src="{encoded_path}" width="200">',
+        "",
+        "**GitHub Pages URL**",
+        "",
+        "```text",
+        pages,
+        "```",
+        "",
+        "**Raw URL**",
+        "",
+        "```text",
+        raw,
+        "```",
+        "",
+        f"[Open Image]({pages}) | [Raw Image]({raw})",
+        "",
+        "</details>",
+        "",
+    ])
+
+
+# ==========================================
+# Recursive Folder Renderer
+# ==========================================
+
+def render_folder(folder, depth=0):
+    total = count_assets(folder)
+
+    lines = [
+        "<details>",
+        (
+            f"<summary><b>{escape(folder.name)}</b>"
+            f" ({total} assets)</summary>"
+        ),
+        "",
+    ]
+
+    folders = get_folders(folder)
+    images = get_images(folder)
+
+    # Render nested directories
+    for child in folders:
+        lines.append(
+            render_folder(child, depth + 1)
         )
 
-    sections.append("")
+    # Render images in current directory
+    for image in images:
+        lines.append(render_asset(image))
 
-content = [
-    "# Urusa Assets",
-    "",
-    "Official brand assets and media resources "
-    "for Urusa Hideout and Urusa Hub.",
-    "",
-    f"**Total assets:** {total_assets}",
-    "",
-    "> This README is automatically generated.",
-    "",
-    "---",
-    "",
-    *sections,
-]
+    if total == 0:
+        lines.extend([
+            "*No assets available yet.*",
+            "",
+        ])
 
-(ROOT / "README.md").write_text(
-    "\n".join(content) + "\n",
-    encoding="utf-8"
-)
+    lines.extend([
+        "</details>",
+        "",
+    ])
 
-print(f"README updated with {total_assets} assets.")
+    return "\n".join(lines)
+
+
+# ==========================================
+# README Generator
+# ==========================================
+
+def generate_readme():
+    total = count_assets(ROOT)
+
+    content = [
+        "# Urusa Assets",
+        "",
+        "Official brand assets and media resources "
+        "for Urusa Hideout and Urusa Hub.",
+        "",
+        f"**Total assets:** {total}",
+        "",
+        "> This README is automatically generated.",
+        "",
+        "## Usage",
+        "",
+        "1. Expand a folder.",
+        "2. Select an image.",
+        "3. Use the copy button to copy its URL.",
+        "",
+        "---",
+        "",
+        "## Asset Library",
+        "",
+    ]
+
+    for folder in get_folders(ROOT):
+        content.append(render_folder(folder))
+
+    for image in get_images(ROOT):
+        content.append(render_asset(image))
+
+    content.extend([
+        "---",
+        "",
+        "## Links",
+        "",
+        f"- [GitHub Repository]"
+        f"(https://github.com/{USERNAME}/{REPOSITORY})",
+        "",
+        "---",
+        "",
+        "Maintained by Urusa Hideout.",
+    ])
+
+    readme = ROOT / "README.md"
+
+    readme.write_text(
+        "\n".join(content) + "\n",
+        encoding="utf-8"
+    )
+
+    print(f"README updated successfully.")
+    print(f"Total assets: {total}")
+
+
+if __name__ == "__main__":
+    generate_readme()
