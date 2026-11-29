@@ -322,23 +322,23 @@ Read the [Contribution Guidelines](CONTRIBUTING.md) before making changes.
 > <summary>📁 <b>discord</b> (2 assets)</summary>
 >
 > > <details>
-> > <summary>🖼️ discord-suppor-banner-v1.png</summary>
+> > <summary>🖼️ discord-support-banner-v1.png</summary>
 > >
-> > > <img src="4-banners/discord/discord-suppor-banner-v1.png" width="240">
+> > > <img src="4-banners/discord/discord-support-banner-v1.png" width="240">
 > > >
 > > > **GitHub Pages URL**
 > > >
 > > > ```text
-> > > https://manhnha210505.github.io/urusa-assets/4-banners/discord/discord-suppor-banner-v1.png
+> > > https://manhnha210505.github.io/urusa-assets/4-banners/discord/discord-support-banner-v1.png
 > > > ```
 > > >
 > > > **Raw URL**
 > > >
 > > > ```text
-> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/4-banners/discord/discord-suppor-banner-v1.png
+> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/4-banners/discord/discord-support-banner-v1.png
 > > > ```
 > > >
-> > > [Open Image](https://manhnha210505.github.io/urusa-assets/4-banners/discord/discord-suppor-banner-v1.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/4-banners/discord/discord-suppor-banner-v1.png)
+> > > [Open Image](https://manhnha210505.github.io/urusa-assets/4-banners/discord/discord-support-banner-v1.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/4-banners/discord/discord-support-banner-v1.png)
 > >
 > > </details>
 > >
