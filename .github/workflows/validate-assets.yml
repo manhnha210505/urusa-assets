@@ -1,0 +1,88 @@
+name: Asset Validation
+
+on:
+  pull_request:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: asset-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-assets:
+    name: Validate Assets
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Fetch baseline
+        run: |
+          git fetch origin main
+
+      - name: Validate assets
+        run: |
+          python scripts/validate_assets.py --base origin/main
+
+      - name: Validation summary
+        if: always()
+        run: |
+          echo "## Asset Validation" >> "$GITHUB_STEP_SUMMARY"
+          echo "Status: ${{ job.status }}" >> "$GITHUB_STEP_SUMMARY"
+
+  validate-readme:
+    name: Validate README
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Generate README
+        run: |
+          python scripts/generate_readme.py
+
+      - name: Check README consistency
+        run: |
+          if ! git diff --exit-code -- README.md; then
+            echo "::error::README.md is outdated."
+            echo "Run python3 scripts/generate_readme.py"
+            echo "Commit the generated README and push again."
+            exit 1
+          fi
+
+      - name: Validation summary
+        if: always()
+        run: |
+          echo "## README Validation" >> "$GITHUB_STEP_SUMMARY"
+          echo "Status: ${{ job.status }}" >> "$GITHUB_STEP_SUMMARY"
