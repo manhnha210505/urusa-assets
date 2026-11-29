@@ -5,7 +5,7 @@ from html import escape
 
 
 # ==================================================
-# CONFIGURATION
+# URUSA ASSETS - README GENERATOR V5.0
 # ==================================================
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -14,9 +14,10 @@ USERNAME = "manhnha210505"
 REPOSITORY = "urusa-assets"
 BRANCH = "main"
 
-PAGES_URL = (
-    f"https://{USERNAME}.github.io/{REPOSITORY}"
-)
+TEMPLATE_FILE = ROOT / "README.template.md"
+OUTPUT_FILE = ROOT / "README.md"
+
+PAGES_URL = f"https://{USERNAME}.github.io/{REPOSITORY}"
 
 RAW_URL = (
     f"https://raw.githubusercontent.com/"
@@ -37,6 +38,7 @@ EXTENSIONS = {
 EXCLUDED_DIRECTORIES = {
     ".git",
     ".github",
+    ".vscode",
     "scripts",
     "node_modules",
     "__pycache__",
@@ -108,10 +110,6 @@ def format_asset_count(total):
 # ==================================================
 
 def indent_block(content):
-    """
-    Indent Markdown content using nested blockquotes.
-    """
-
     return "\n".join(
         f"> {line}" if line else ">"
         for line in content.splitlines()
@@ -154,10 +152,7 @@ def render_asset(image):
 
     return "\n".join([
         "<details>",
-        (
-            f"<summary>"
-            f"{escape(image.name)}</summary>"
-        ),
+        f"<summary>🖼️ {escape(image.name)}</summary>",
         "",
         indent_block(body),
         "",
@@ -175,30 +170,21 @@ def render_folder(folder):
 
     children = []
 
-    # Render nested directories
     for child in get_folders(folder):
-        children.append(
-            render_folder(child)
-        )
+        children.append(render_folder(child))
 
-    # Render images in the current directory
     for image in get_images(folder):
-        children.append(
-            render_asset(image)
-        )
+        children.append(render_asset(image))
 
-    # Handle empty directories
     if not children:
-        children.append(
-            "*No assets available yet.*"
-        )
+        children.append("*No assets available yet.*")
 
     body = "\n\n".join(children)
 
     return "\n".join([
         "<details>",
         (
-            f"<summary>"
+            f"<summary>📁 "
             f"<b>{escape(folder.name)}</b>"
             f" ({format_asset_count(total)})"
             f"</summary>"
@@ -212,80 +198,96 @@ def render_folder(folder):
 
 
 # ==================================================
+# ASSET LIBRARY GENERATOR
+# ==================================================
+
+def generate_asset_library():
+    sections = []
+
+    for folder in get_folders(ROOT):
+        sections.append(render_folder(folder))
+
+    for image in get_images(ROOT):
+        sections.append(render_asset(image))
+
+    if not sections:
+        return "*No assets available yet.*"
+
+    return "\n".join(sections).strip()
+
+
+# ==================================================
+# TEMPLATE VALIDATION
+# ==================================================
+
+def load_template():
+    if not TEMPLATE_FILE.is_file():
+        raise FileNotFoundError(
+            f"Template not found: {TEMPLATE_FILE}"
+        )
+
+    template = TEMPLATE_FILE.read_text(
+        encoding="utf-8"
+    )
+
+    required_placeholders = [
+        "{{TOTAL_ASSETS}}",
+        "{{ASSET_LIBRARY}}",
+    ]
+
+    for placeholder in required_placeholders:
+        if placeholder not in template:
+            raise ValueError(
+                f"Missing template placeholder: {placeholder}"
+            )
+
+    return template
+
+
+# ==================================================
 # README GENERATOR
 # ==================================================
 
 def generate_readme():
     total = count_assets(ROOT)
 
-    content = [
-        "# Urusa Assets",
-        "",
-        "Official brand assets and media resources "
-        "for Urusa Hideout and Urusa Hub.",
-        "",
-        f"**Total assets:** {total}",
-        "",
-        "> [!NOTE]",
-        "> This README is automatically generated.",
-        "> Manual changes may be overwritten.",
-        "",
-        "---",
-        "",
-        "## Usage",
-        "",
-        "1. Expand a folder.",
-        "2. Navigate to an image.",
-        "3. Expand the image to preview it.",
-        "4. Use the copy button to copy its URL.",
-        "",
-        "---",
-        "",
-        "## Asset Library",
-        "",
-    ]
+    template = load_template()
 
-    # Render root directories
-    for folder in get_folders(ROOT):
-        content.append(
-            render_folder(folder)
+    asset_library = generate_asset_library()
+
+    content = template.replace(
+        "{{TOTAL_ASSETS}}",
+        str(total),
+    ).replace(
+        "{{ASSET_LIBRARY}}",
+        asset_library,
+    )
+
+    content = content.rstrip() + "\n"
+
+    if OUTPUT_FILE.exists():
+        current_content = OUTPUT_FILE.read_text(
+            encoding="utf-8"
         )
 
-    # Render images located in the repository root
-    for image in get_images(ROOT):
-        content.append(
-            render_asset(image)
-        )
+        if current_content == content:
+            print("README is already up to date.")
+            return
 
-    content.extend([
-        "---",
-        "",
-        "## Links",
-        "",
-        f"- [GitHub Repository]"
-        f"(https://github.com/{USERNAME}/{REPOSITORY})",
-        f"- [GitHub Pages]({PAGES_URL}/)",
-        "",
-        "---",
-        "",
-        "Maintained by **Urusa Hideout**.",
-    ])
-
-    readme = ROOT / "README.md"
-
-    readme.write_text(
-        "\n".join(content) + "\n",
+    OUTPUT_FILE.write_text(
+        content,
         encoding="utf-8",
     )
 
-    print("=" * 50)
-    print("Urusa Assets README Generator")
-    print("=" * 50)
+    print("=" * 55)
+    print("Urusa Assets README Generator V5.0")
+    print("=" * 55)
     print(f"Repository : {REPOSITORY}")
     print(f"Assets     : {total}")
-    print(f"Output     : {readme}")
+    print(f"Template   : {TEMPLATE_FILE.name}")
+    print(f"Output     : {OUTPUT_FILE.name}")
     print("Status     : SUCCESS")
-    print("=" * 50)
+    print("=" * 55)
 
 
 # ==================================================
