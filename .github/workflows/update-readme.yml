@@ -1,0 +1,55 @@
+
+name: Update Asset README
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "branding/**"
+      - "banners/**"
+      - "embeds/**"
+      - "icons/**"
+      - "scripts/generate_readme.py"
+      - ".github/workflows/update-readme.yml"
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-assets-readme
+  cancel-in-progress: false
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate README
+        run: python scripts/generate_readme.py
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add README.md
+
+          if git diff --cached --quiet; then
+            echo "No changes detected."
+          else
+            git commit -m "docs: auto-update asset README"
+            git push origin main
+          fi
