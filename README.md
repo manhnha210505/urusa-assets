@@ -2,7 +2,7 @@
 
 Official brand assets and media resources for **Urusa Hideout** and **Urusa Hub**.
 
-![Assets](https://img.shields.io/badge/Assets-11-9B59B6)
+![Assets](https://img.shields.io/badge/Assets-13-9B59B6)
 ![Hosting](https://img.shields.io/badge/Hosting-GitHub%20Pages-238636)
 ![README](https://img.shields.io/badge/README-Automated-0969DA)
 ![Contributions](https://img.shields.io/badge/Contributions-Welcome-9B59B6)
@@ -27,7 +27,7 @@ This repository provides publicly accessible resources for:
 
 | Property       | Value                   |
 | -------------- | ----------------------- |
-| Total Assets   | 11        |
+| Total Assets   | 13        |
 | Hosting        | GitHub Pages            |
 | Documentation  | Automatically generated |
 | Default Branch | main                    |
@@ -102,11 +102,33 @@ Read the [Contribution Guidelines](CONTRIBUTING.md) before making changes.
 ## 📂 Asset Library
 
 <details>
-<summary>📁 <b>1-branding</b> (8 assets)</summary>
+<summary>📁 <b>1-branding</b> (10 assets)</summary>
 
 > <details>
-> <summary>📁 <b>1-primary-logo</b> (2 assets)</summary>
+> <summary>📁 <b>1-primary-logo</b> (4 assets)</summary>
 >
+> > <details>
+> > <summary>🖼️ urusa-primary-logo-nobg-1024x1024.jpg</summary>
+> >
+> > > <img src="1-branding/1-primary-logo/urusa-primary-logo-nobg-1024x1024.jpg" width="240">
+> > >
+> > > **GitHub Pages URL**
+> > >
+> > > ```text
+> > > https://manhnha210505.github.io/urusa-assets/1-branding/1-primary-logo/urusa-primary-logo-nobg-1024x1024.jpg
+> > > ```
+> > >
+> > > **Raw URL**
+> > >
+> > > ```text
+> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/1-primary-logo/urusa-primary-logo-nobg-1024x1024.jpg
+> > > ```
+> > >
+> > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/1-primary-logo/urusa-primary-logo-nobg-1024x1024.jpg) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/1-primary-logo/urusa-primary-logo-nobg-1024x1024.jpg)
+> >
+> > </details>
+> >
+> >
 > > <details>
 > > <summary>🖼️ Urusa-Primary-Logo-NoBG.png</summary>
 > >
@@ -125,6 +147,28 @@ Read the [Contribution Guidelines](CONTRIBUTING.md) before making changes.
 > > > ```
 > > >
 > > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/1-primary-logo/Urusa-Primary-Logo-NoBG.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/1-primary-logo/Urusa-Primary-Logo-NoBG.png)
+> >
+> > </details>
+> >
+> >
+> > <details>
+> > <summary>🖼️ urusa-primary-logo-whitebg-1024x1024.jpg</summary>
+> >
+> > > <img src="1-branding/1-primary-logo/urusa-primary-logo-whitebg-1024x1024.jpg" width="240">
+> > >
+> > > **GitHub Pages URL**
+> > >
+> > > ```text
+> > > https://manhnha210505.github.io/urusa-assets/1-branding/1-primary-logo/urusa-primary-logo-whitebg-1024x1024.jpg
+> > > ```
+> > >
+> > > **Raw URL**
+> > >
+> > > ```text
+> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/1-primary-logo/urusa-primary-logo-whitebg-1024x1024.jpg
+> > > ```
+> > >
+> > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/1-primary-logo/urusa-primary-logo-whitebg-1024x1024.jpg) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/1-primary-logo/urusa-primary-logo-whitebg-1024x1024.jpg)
 > >
 > > </details>
 > >
