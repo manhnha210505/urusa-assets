@@ -2,7 +2,7 @@
 
 Official brand assets and media resources for **Urusa Hideout** and **Urusa Hub**.
 
-![Assets](https://img.shields.io/badge/Assets-13-9B59B6)
+![Assets](https://img.shields.io/badge/Assets-14-9B59B6)
 ![Hosting](https://img.shields.io/badge/Hosting-GitHub%20Pages-238636)
 ![README](https://img.shields.io/badge/README-Automated-0969DA)
 ![Contributions](https://img.shields.io/badge/Contributions-Welcome-9B59B6)
@@ -27,7 +27,7 @@ This repository provides publicly accessible resources for:
 
 | Property       | Value                   |
 | -------------- | ----------------------- |
-| Total Assets   | 13        |
+| Total Assets   | 14        |
 | Hosting        | GitHub Pages            |
 | Documentation  | Automatically generated |
 | Default Branch | main                    |
@@ -102,7 +102,7 @@ Read the [Contribution Guidelines](CONTRIBUTING.md) before making changes.
 ## 📂 Asset Library
 
 <details>
-<summary>📁 <b>1-branding</b> (10 assets)</summary>
+<summary>📁 <b>1-branding</b> (11 assets)</summary>
 
 > <details>
 > <summary>📁 <b>1-primary-logo</b> (4 assets)</summary>
@@ -174,23 +174,23 @@ Read the [Contribution Guidelines](CONTRIBUTING.md) before making changes.
 > >
 > >
 > > <details>
-> > <summary>🖼️ urusa-primary-logo-whitebg-1535x1024.png</summary>
+> > <summary>🖼️ urusa-primary-logo-whitebg.png</summary>
 > >
-> > > <img src="1-branding/1-primary-logo/urusa-primary-logo-whitebg-1535x1024.png" width="240">
+> > > <img src="1-branding/1-primary-logo/urusa-primary-logo-whitebg.png" width="240">
 > > >
 > > > **GitHub Pages URL**
 > > >
 > > > ```text
-> > > https://manhnha210505.github.io/urusa-assets/1-branding/1-primary-logo/urusa-primary-logo-whitebg-1535x1024.png
+> > > https://manhnha210505.github.io/urusa-assets/1-branding/1-primary-logo/urusa-primary-logo-whitebg.png
 > > > ```
 > > >
 > > > **Raw URL**
 > > >
 > > > ```text
-> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/1-primary-logo/urusa-primary-logo-whitebg-1535x1024.png
+> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/1-primary-logo/urusa-primary-logo-whitebg.png
 > > > ```
 > > >
-> > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/1-primary-logo/urusa-primary-logo-whitebg-1535x1024.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/1-primary-logo/urusa-primary-logo-whitebg-1535x1024.png)
+> > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/1-primary-logo/urusa-primary-logo-whitebg.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/1-primary-logo/urusa-primary-logo-whitebg.png)
 > >
 > > </details>
 >
@@ -269,26 +269,48 @@ Read the [Contribution Guidelines](CONTRIBUTING.md) before making changes.
 >
 >
 > <details>
-> <summary>📁 <b>3-monochrome-logo</b> (1 asset)</summary>
+> <summary>📁 <b>3-monochrome-logo</b> (2 assets)</summary>
 >
 > > <details>
-> > <summary>🖼️ White Bear Crescent Emblem.png</summary>
+> > <summary>🖼️ urusa-monochrome-blackbg-1535x1024.png</summary>
 > >
-> > > <img src="1-branding/3-monochrome-logo/White%20Bear%20Crescent%20Emblem.png" width="240">
+> > > <img src="1-branding/3-monochrome-logo/urusa-monochrome-blackbg-1535x1024.png" width="240">
 > > >
 > > > **GitHub Pages URL**
 > > >
 > > > ```text
-> > > https://manhnha210505.github.io/urusa-assets/1-branding/3-monochrome-logo/White%20Bear%20Crescent%20Emblem.png
+> > > https://manhnha210505.github.io/urusa-assets/1-branding/3-monochrome-logo/urusa-monochrome-blackbg-1535x1024.png
 > > > ```
 > > >
 > > > **Raw URL**
 > > >
 > > > ```text
-> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/3-monochrome-logo/White%20Bear%20Crescent%20Emblem.png
+> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/3-monochrome-logo/urusa-monochrome-blackbg-1535x1024.png
 > > > ```
 > > >
-> > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/3-monochrome-logo/White%20Bear%20Crescent%20Emblem.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/3-monochrome-logo/White%20Bear%20Crescent%20Emblem.png)
+> > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/3-monochrome-logo/urusa-monochrome-blackbg-1535x1024.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/3-monochrome-logo/urusa-monochrome-blackbg-1535x1024.png)
+> >
+> > </details>
+> >
+> >
+> > <details>
+> > <summary>🖼️ urusa-monochrome-nobg-1024x1024.png</summary>
+> >
+> > > <img src="1-branding/3-monochrome-logo/urusa-monochrome-nobg-1024x1024.png" width="240">
+> > >
+> > > **GitHub Pages URL**
+> > >
+> > > ```text
+> > > https://manhnha210505.github.io/urusa-assets/1-branding/3-monochrome-logo/urusa-monochrome-nobg-1024x1024.png
+> > > ```
+> > >
+> > > **Raw URL**
+> > >
+> > > ```text
+> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/3-monochrome-logo/urusa-monochrome-nobg-1024x1024.png
+> > > ```
+> > >
+> > > [Open Image](https://manhnha210505.github.io/urusa-assets/1-branding/3-monochrome-logo/urusa-monochrome-nobg-1024x1024.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/1-branding/3-monochrome-logo/urusa-monochrome-nobg-1024x1024.png)
 > >
 > > </details>
 >
