@@ -2,7 +2,7 @@
 
 Official brand assets and media resources for **Urusa Hideout** and **Urusa Hub**.
 
-![Assets](https://img.shields.io/badge/Assets-15-9B59B6)
+![Assets](https://img.shields.io/badge/Assets-16-9B59B6)
 ![Hosting](https://img.shields.io/badge/Hosting-GitHub%20Pages-238636)
 ![README](https://img.shields.io/badge/README-Automated-0969DA)
 ![Contributions](https://img.shields.io/badge/Contributions-Welcome-9B59B6)
@@ -27,7 +27,7 @@ This repository provides publicly accessible resources for:
 
 | Property       | Value                   |
 | -------------- | ----------------------- |
-| Total Assets   | 15        |
+| Total Assets   | 16        |
 | Hosting        | GitHub Pages            |
 | Documentation  | Automatically generated |
 | Default Branch | main                    |
@@ -382,10 +382,10 @@ Read the [Contribution Guidelines](CONTRIBUTING.md) before making changes.
 </details>
 
 <details>
-<summary>📁 <b>4-banners</b> (4 assets)</summary>
+<summary>📁 <b>4-banners</b> (5 assets)</summary>
 
 > <details>
-> <summary>📁 <b>discord</b> (4 assets)</summary>
+> <summary>📁 <b>discord</b> (5 assets)</summary>
 >
 > > <details>
 > > <summary>🖼️ discord-staff-handbook.png</summary>
@@ -471,6 +471,28 @@ Read the [Contribution Guidelines](CONTRIBUTING.md) before making changes.
 > > > ```
 > > >
 > > > [Open Image](https://manhnha210505.github.io/urusa-assets/4-banners/discord/urusa-hideout-staff-procedures-banner-1600x600.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/4-banners/discord/urusa-hideout-staff-procedures-banner-1600x600.png)
+> >
+> > </details>
+> >
+> >
+> > <details>
+> > <summary>🖼️ urusa-hideout-staff-response-library-1600x600.png</summary>
+> >
+> > > <img src="4-banners/discord/urusa-hideout-staff-response-library-1600x600.png" width="240">
+> > >
+> > > **GitHub Pages URL**
+> > >
+> > > ```text
+> > > https://manhnha210505.github.io/urusa-assets/4-banners/discord/urusa-hideout-staff-response-library-1600x600.png
+> > > ```
+> > >
+> > > **Raw URL**
+> > >
+> > > ```text
+> > > https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/4-banners/discord/urusa-hideout-staff-response-library-1600x600.png
+> > > ```
+> > >
+> > > [Open Image](https://manhnha210505.github.io/urusa-assets/4-banners/discord/urusa-hideout-staff-response-library-1600x600.png) | [Raw Image](https://raw.githubusercontent.com/manhnha210505/urusa-assets/main/4-banners/discord/urusa-hideout-staff-response-library-1600x600.png)
 > >
 > > </details>
 >
